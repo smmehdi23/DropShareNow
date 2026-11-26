@@ -1,0 +1,4 @@
+# DropShareNow uses only the Python standard library.
+# Optional (only needed for plot.py graph generation):
+# matplotlib>=3.8
+

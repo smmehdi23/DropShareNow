@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated / temporary transfer artifacts
+*.bin
+*.tmp
+*.part
+*.log
+received/
+benchmark-received/
+graphs/
+summary.csv
+summary.md
+
+# Frontend dependencies & build output
+node_modules/
+web/dist/
+
+# Local report drafts, figures & submission binaries
+FINAL_REPORT.md
+REPORT_DRAFT.md
+REPORT_OUTLINE.md
+report_figures/
+*.docx
+*.pdf
+
